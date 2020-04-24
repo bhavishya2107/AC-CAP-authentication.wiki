@@ -12,8 +12,8 @@
     "newMentor": {
         "todosCreated": [],
         "_id": "5ea2e8a9c80e842dc4f93dbf",
-        "name": "Suraj",
-        "email": "suraj@gmail.com",
+        "name": "Ankit",
+        "email": "ankit@gmail.com",
         "createdAt": "2020-04-24T13:24:57.111Z",
         "updatedAt": "2020-04-24T13:24:57.111Z",
         "__v": 0
